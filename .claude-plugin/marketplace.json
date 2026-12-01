@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "travel-hacks",
+  "description": "Travel hacking plugins. Flights, hotels, points, miles, awards.",
+  "owner": {
+    "name": "Pulkit Malik"
+  },
+  "plugins": [
+    {
+      "name": "travel-hacker",
+      "source": "./",
+      "description": "AI-powered travel hacking with points, miles, and award flights. 42 skills + 7 MCP servers for flight search, hotel comparison, loyalty balance tracking, and award optimization across 27 mileage programs.",
+      "author": {
+        "name": "Pulkit Malik"
+      },
+      "homepage": "https://github.com/pulkitmalik099-ctrl/Travel-hacks",
+      "repository": "https://github.com/pulkitmalik099-ctrl/Travel-hacks",
+      "license": "MIT",
+      "keywords": [
+        "travel",
+        "flights",
+        "hotels",
+        "points",
+        "miles",
+        "award-travel",
+        "loyalty",
+        "trip-planning"
+      ],
+      "category": "productivity"
+    }
+  ]
+}

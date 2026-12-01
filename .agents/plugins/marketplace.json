@@ -1,0 +1,20 @@
+{
+  "name": "travel-hacks",
+  "interface": {
+    "displayName": "Travel Hacks"
+  },
+  "plugins": [
+    {
+      "name": "travel-hacks",
+      "source": {
+        "source": "local",
+        "path": "./plugins/travel-hacks"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
